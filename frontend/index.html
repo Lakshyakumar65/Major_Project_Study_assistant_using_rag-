@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Study<span class="highlight">Buddy</span></h2>
+            </div>
+            
+            <div class="upload-section">
+                <h3>Upload Material</h3>
+                <p class="subtitle">Only .txt files supported</p>
+                <div class="file-drop-area" id="drop-area">
+                    <span class="icon">📄</span>
+                    <span class="file-msg">Drag & Drop or Click</span>
+                    <input type="file" id="file-input" accept=".txt">
+                </div>
+                <div id="upload-status"></div>
+            </div>
+
+            <div class="info-section">
+                <h3>System Info</h3>
+                <div class="status-item">
+                    <span class="status-dot online"></span>
+                    <span>Backend Active</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-dot online"></span>
+                    <span>NCERT Biology Loaded</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-interface">
+            <div class="chat-header">
+                <h1>Study Assistant</h1>
+                <p>Ask questions from your uploaded notes or the biology textbook.</p>
+            </div>
+
+            <div class="chat-container" id="chat-container">
+                <div class="message system">
+                    <div class="message-content">
+                        Hello! I'm your AI Study Assistant. I'm pre-trained on NCERT 10th Biology. You can also upload your own text notes. How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask a question..." autocomplete="off">
+                    <button id="send-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

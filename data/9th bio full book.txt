@@ -1,0 +1,219 @@
+NCERT Class 10 Biology - Life Processes
+
+Life Processes
+
+All living organisms perform certain basic functions to maintain life. These basic functions are called life processes. The major life processes include nutrition, respiration, transportation, and excretion.
+
+Nutrition
+
+Nutrition is the process by which organisms obtain and utilize food. There are two main modes of nutrition: autotrophic nutrition and heterotrophic nutrition.
+
+Autotrophic Nutrition
+
+Autotrophic organisms, such as green plants, can synthesize their own food from simple inorganic substances like carbon dioxide and water in the presence of sunlight and chlorophyll. This process is called photosynthesis. The process of photosynthesis can be represented by the equation: 6CO2 + 6H2O → C6H12O6 + 6O2. Photosynthesis occurs in the chloroplasts of plant cells, specifically in structures called chlorophyll. The process involves two main stages: the light-dependent reactions and the light-independent reactions (Calvin cycle).
+
+Heterotrophic Nutrition
+
+Heterotrophic organisms cannot synthesize their own food and depend on other organisms for nutrition. There are different types of heterotrophic nutrition including saprophytic nutrition (feeding on dead organic matter), parasitic nutrition (obtaining nutrients from a living host), and holozoic nutrition (ingesting complex organic food material).
+
+Human Digestive System
+
+The human digestive system consists of the alimentary canal and associated glands. The alimentary canal includes the mouth, esophagus, stomach, small intestine, large intestine, and anus. The process of digestion begins in the mouth where food is mechanically broken down by teeth and mixed with saliva containing the enzyme salivary amylase. The food then passes through the esophagus to the stomach where it is mixed with gastric juice containing pepsin and hydrochloric acid. The partially digested food then enters the small intestine where most digestion and absorption occurs. The small intestine receives secretions from the liver (bile) and pancreas (pancreatic juice) which help in the digestion of fats, proteins, and carbohydrates. The inner lining of the small intestine has numerous finger-like projections called villi which increase the surface area for absorption. The undigested food passes into the large intestine where water is absorbed, and the remaining waste is expelled through the anus.
+
+Respiration
+
+Respiration is the process by which organisms break down glucose to release energy. There are two types of respiration: aerobic respiration and anaerobic respiration.
+
+Aerobic Respiration
+
+Aerobic respiration occurs in the presence of oxygen and results in the complete breakdown of glucose into carbon dioxide and water, releasing a large amount of energy. The process can be represented by the equation: C6H12O6 + 6O2 → 6CO2 + 6H2O + Energy (ATP). Aerobic respiration occurs in the mitochondria of cells and involves three main stages: glycolysis, Krebs cycle, and electron transport chain.
+
+Anaerobic Respiration
+
+Anaerobic respiration occurs in the absence of oxygen and results in the incomplete breakdown of glucose. In yeast and some microorganisms, anaerobic respiration produces ethanol and carbon dioxide (fermentation). In muscle cells during intense exercise when oxygen supply is insufficient, anaerobic respiration produces lactic acid, which can cause muscle fatigue.
+
+Human Respiratory System
+
+The human respiratory system consists of the nose, pharynx, larynx, trachea, bronchi, and lungs. Air enters through the nostrils where it is filtered, warmed, and moistened. It then passes through the pharynx and larynx into the trachea, which divides into two bronchi, one for each lung. The bronchi further divide into smaller bronchioles that end in tiny air sacs called alveoli. The alveoli are surrounded by blood capillaries where gas exchange occurs. Oxygen from the inhaled air diffuses into the blood, while carbon dioxide from the blood diffuses into the alveoli to be exhaled.
+
+Transportation
+
+Transportation is the process by which substances like nutrients, oxygen, hormones, and waste products are carried from one part of the body to another.
+
+Human Circulatory System
+
+The human circulatory system consists of the heart, blood vessels, and blood. The heart is a muscular organ that pumps blood throughout the body. It has four chambers: two atria (upper chambers) and two ventricles (lower chambers). The right side of the heart receives deoxygenated blood from the body and pumps it to the lungs for oxygenation. The left side receives oxygenated blood from the lungs and pumps it to the rest of the body. Blood vessels include arteries (carry blood away from the heart), veins (carry blood to the heart), and capillaries (tiny vessels where exchange of materials occurs). Blood consists of plasma (liquid portion) and blood cells (red blood cells, white blood cells, and platelets). Red blood cells contain hemoglobin which binds to oxygen for transport.
+
+Transportation in Plants
+
+Plants have two types of vascular tissues for transportation: xylem and phloem. Xylem transports water and minerals from the roots to the leaves through a process involving root pressure and transpiration pull. Phloem transports food (mainly sucrose) prepared by the leaves to other parts of the plant through a process called translocation.
+
+Excretion
+
+Excretion is the process by which metabolic waste products are removed from the body.
+
+Human Excretory System
+
+The human excretory system consists primarily of the kidneys, ureters, urinary bladder, and urethra. The kidneys are bean-shaped organs that filter blood to remove waste products and excess water, forming urine. Each kidney contains millions of functional units called nephrons. A nephron consists of a glomerulus (cluster of capillaries) enclosed in a Bowman's capsule, and a long tubule. Blood is filtered in the glomerulus, and useful substances like glucose and amino acids are reabsorbed in the tubule. The remaining fluid (urine) contains urea, excess water, and salts. Urine passes from the kidneys through the ureters to the urinary bladder where it is stored until elimination through the urethra.
+
+Excretion in Plants
+
+Plants excrete waste products through stomata (water vapor and oxygen during photosynthesis, carbon dioxide during respiration), through falling leaves, and by storing waste in dead cells and bark.
+
+Control and Coordination
+
+Control and coordination in living organisms are achieved through the nervous system and the endocrine system.
+
+Nervous System
+
+The nervous system consists of the brain, spinal cord, and nerves. It receives information from the environment through receptors, processes it, and sends appropriate responses through effectors. A nerve impulse is an electrical signal that travels along neurons. A neuron consists of a cell body, dendrites (receive signals), and an axon (transmits signals). The junction between two neurons is called a synapse, where the nerve impulse is transmitted through chemical messengers called neurotransmitters.
+
+The Human Brain
+
+The human brain is the control center of the nervous system. It has three main parts: the forebrain, midbrain, and hindbrain. The forebrain includes the cerebrum (responsible for thinking, memory, and voluntary actions) and the thalamus and hypothalamus (regulate body temperature, hunger, and thirst). The midbrain connects the forebrain and hindbrain and controls reflex movements of the head, neck, and eyes. The hindbrain includes the cerebellum (controls balance and posture), pons, and medulla (controls involuntary actions like breathing and heartbeat).
+
+Reflex Actions
+
+A reflex action is an automatic, rapid, involuntary response to a stimulus. Reflex actions protect the body from harm. The pathway of a reflex action is called a reflex arc, which includes: receptor → sensory neuron → spinal cord → motor neuron → effector. Reflex arcs allow for quick responses without involving the brain.
+
+Endocrine System
+
+The endocrine system consists of glands that secrete hormones directly into the bloodstream. Hormones are chemical messengers that regulate various body functions. Major endocrine glands include:
+
+1. Pituitary gland: Called the master gland; controls other endocrine glands and produces growth hormone
+2. Thyroid gland: Produces thyroxine which regulates metabolism
+3. Adrenal glands: Produce adrenaline which prepares the body for emergency situations
+4. Pancreas: Produces insulin which regulates blood sugar levels
+5. Testes (in males): Produce testosterone
+6. Ovaries (in females): Produce estrogen and progesterone
+
+Coordination in Plants
+
+Plants also show coordination in response to environmental stimuli. Plant movements include:
+
+1. Tropisms: Directional growth movements in response to stimuli (phototropism - response to light, geotropism - response to gravity, hydrotropism - response to water, chemotropism - response to chemicals)
+2. Nastic movements: Non-directional movements (touch-me-not plant closing leaves when touched)
+
+Plant hormones (phytohormones) control various processes:
+- Auxins: Promote cell elongation, root formation
+- Gibberellins: Promote stem growth, seed germination
+- Cytokinins: Promote cell division
+- Abscisic acid: Inhibits growth, causes stomatal closure
+
+Reproduction
+
+Reproduction is the biological process by which organisms produce offspring. There are two types: asexual reproduction and sexual reproduction.
+
+Asexual Reproduction
+
+Asexual reproduction involves a single parent and produces offspring that are genetically identical to the parent. Types of asexual reproduction include:
+
+1. Fission: The parent organism divides into two or more parts (binary fission in amoeba, multiple fission in plasmodium)
+2. Fragmentation: The body breaks into fragments, each developing into a new organism (spirogyra)
+3. Regeneration: Ability to develop new organisms from body parts (planaria, hydra)
+4. Budding: A small outgrowth develops into a new organism (yeast, hydra)
+5. Vegetative propagation: New plants develop from vegetative parts (stem, roots, leaves) of the parent plant (potato tubers, ginger rhizomes, bryophyllum leaves)
+6. Spore formation: Spores are produced which germinate into new organisms (fungi, ferns)
+
+Sexual Reproduction
+
+Sexual reproduction involves two parents (male and female) and the fusion of male and female gametes. It produces offspring with genetic variation.
+
+Sexual Reproduction in Flowering Plants
+
+Flowers are the reproductive organs of plants. A typical flower has:
+- Sepals: Protect the flower bud
+- Petals: Attract pollinators
+- Stamens: Male reproductive organs consisting of anther (produces pollen) and filament
+- Carpel/Pistil: Female reproductive organ consisting of stigma, style, and ovary (contains ovules)
+
+Pollination is the transfer of pollen from anther to stigma. It can be self-pollination (within the same flower) or cross-pollination (between different flowers). After pollination, fertilization occurs where the male gamete fuses with the female gamete (egg cell) in the ovule. The fertilized egg develops into an embryo, the ovule develops into a seed, and the ovary develops into a fruit.
+
+Human Reproductive System
+
+Male Reproductive System: Consists of testes (produce sperm and testosterone), vas deferens (sperm duct), seminal vesicles, prostate gland, and penis.
+
+Female Reproductive System: Consists of ovaries (produce eggs and hormones), fallopian tubes (site of fertilization), uterus (where fetus develops), and vagina.
+
+The menstrual cycle in females is approximately 28 days long. It involves the development and release of an egg from the ovary (ovulation), preparation of the uterine lining for implantation, and if fertilization doesn't occur, the shedding of the uterine lining (menstruation).
+
+If fertilization occurs, the zygote undergoes cell division to form an embryo, which implants in the uterine wall. The embryo develops into a fetus over approximately 9 months (gestation period). The placenta is a disc-shaped structure that provides nutrients and oxygen to the fetus and removes waste products.
+
+Heredity and Evolution
+
+Heredity
+
+Heredity is the transmission of traits from parents to offspring. Gregor Mendel, through his experiments on pea plants, discovered the fundamental laws of inheritance.
+
+Mendel's Laws:
+1. Law of Dominance: When two contrasting traits are crossed, one trait (dominant) expresses itself while the other (recessive) remains hidden in the first generation
+2. Law of Segregation: The two alleles for a trait separate during gamete formation
+3. Law of Independent Assortment: Genes for different traits are inherited independently
+
+Genes and Chromosomes
+
+Genes are units of heredity located on chromosomes. Chromosomes are thread-like structures in the nucleus made of DNA and proteins. Humans have 23 pairs of chromosomes (46 total). DNA (deoxyribonucleic acid) is the hereditary material that carries genetic information. DNA has a double helix structure composed of nucleotides, each containing a sugar (deoxyribose), a phosphate group, and a nitrogenous base (adenine, thymine, guanine, or cytosine).
+
+Sex Determination
+
+In humans, sex is determined by sex chromosomes. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). The father's sperm determines the sex of the child.
+
+Evolution
+
+Evolution is the gradual change in inherited characteristics of populations over successive generations. Evidence for evolution includes:
+
+1. Fossils: Preserved remains of organisms that provide a record of past life
+2. Homologous organs: Organs with similar structure but different functions (human arm, whale flipper, bat wing)
+3. Analogous organs: Organs with different structure but similar functions (wings of birds and insects)
+4. Vestigial organs: Organs that have lost their original function through evolution (human appendix, wisdom teeth)
+
+Charles Darwin proposed the theory of evolution by natural selection. According to this theory:
+1. Organisms produce more offspring than can survive
+2. There is variation among individuals
+3. Individuals with favorable variations are more likely to survive and reproduce
+4. These favorable traits are passed to offspring
+5. Over time, the population changes
+
+Speciation is the formation of new species. It occurs when populations become reproductively isolated and accumulate genetic differences over time. Geographic isolation often leads to speciation.
+
+Our Environment
+
+Ecosystem
+
+An ecosystem consists of all living organisms (biotic components) and non-living factors (abiotic components) in a particular area, interacting as a system. Components of an ecosystem include:
+
+Biotic components:
+1. Producers: Organisms that make their own food (green plants, algae)
+2. Consumers: Organisms that consume other organisms (herbivores, carnivores, omnivores)
+3. Decomposers: Organisms that break down dead organic matter (bacteria, fungi)
+
+Food Chain and Food Web
+
+A food chain is a linear sequence showing how energy and nutrients pass from one organism to another. Example: Grass → Grasshopper → Frog → Snake → Hawk
+
+A food web is a complex network of interconnected food chains in an ecosystem.
+
+Energy Flow
+
+Energy flows through an ecosystem from the sun to producers to consumers. Only about 10% of energy is transferred from one trophic level to the next (10% law). The rest is lost as heat during metabolic processes.
+
+Ozone Layer
+
+The ozone layer is a region in the Earth's stratosphere containing high concentrations of ozone (O3). It absorbs most of the sun's harmful ultraviolet radiation. Chemicals like chlorofluorocarbons (CFCs) damage the ozone layer, creating ozone holes. Reduced ozone increases UV radiation reaching Earth, which can cause skin cancer and other health problems.
+
+Waste Management
+
+Biodegradable wastes are materials that can be broken down by decomposers (food scraps, paper, cotton). Non-biodegradable wastes cannot be broken down by natural processes (plastics, metals, glass). The 3R principle helps manage waste: Reduce (use less), Reuse (use again), Recycle (process and make new products).
+
+Environmental Problems
+
+1. Pollution: Contamination of air, water, and soil with harmful substances
+2. Deforestation: Clearing of forests leading to habitat loss and climate change
+3. Global warming: Increase in Earth's average temperature due to greenhouse gases
+4. Loss of biodiversity: Decrease in variety of life forms due to habitat destruction and pollution
+ 1.
+ 2.
+ 3.
+ Describe the structure and functioning of nephrons.
+ What are the methods used by plants to get rid of excretory products?
+ How is the amount of urine produced regulated
